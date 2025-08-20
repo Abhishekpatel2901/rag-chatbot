@@ -1,0 +1,8 @@
+# Ignore the virtual environment
+venv/
+
+# Ignore the .env file with secret keys
+.env
+
+# Ignore temporary files created by the app
+temp_files/

@@ -1,0 +1,12 @@
+streamlit
+python-dotenv
+langchain
+langchain-google-genai
+langchain-openai
+langchain-groq
+langchain-community
+langchain-tavily
+faiss-cpu
+pypdf
+tiktoken
+nest_asyncio
